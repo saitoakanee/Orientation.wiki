@@ -72,7 +72,7 @@ URL: https://about.shinonome.io/
 
 
 
-4 英語Ver.  
+5 英語Ver.  
 ◇──────────────────────────────────────◇  
 Jumpei Taneichi  
 President/CEO  
