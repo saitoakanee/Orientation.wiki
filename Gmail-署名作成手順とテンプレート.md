@@ -61,7 +61,7 @@ URL: https://about.shinonome.io/
 ◇──────────────────────────────────────◇  
 株式会社Shinonome 代表取締役社長/最高経営責任者  
 種市　隼兵  /  TANEICHI JUMPEI  
-  ─────────────────────────────────────  
+　─────────────────────────────────────  
 〒102-0072 東京都千代田区飯田橋4-10-1  
 セントラルプラザ2F オープンカレッジルーム7  
 Tel: 03-6280-7410  
@@ -77,7 +77,7 @@ URL: https://about.shinonome.io/
 Jumpei Taneichi  
 President/CEO  
 Shinonome, inc  
-  ─────────────────────────────────────  
+　─────────────────────────────────────  
 Room7, 2F Central Plaza 4-10-1 Iidabashi  
 Chiyoda-ku, Tokyo 102-0072 japan  
 Tel: +81-3-6280-7410  
